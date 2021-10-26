@@ -63,6 +63,9 @@ with global site tag:
 ```
 ## Add site to GSC:
 1. verify with GA
+
+or
+
 2. verify with adding this meta tag to main page's `head`: (copy from GSC)
 ```
 <meta name="google-site-verification" content="***************" />
