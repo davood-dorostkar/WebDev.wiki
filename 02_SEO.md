@@ -30,3 +30,40 @@ or more custom:
          status=410,
      )
 ```
+## Add site to G Analytics
+with analytics.js:
+
+[Link](https://developers.google.com/analytics/devguides/collection/analyticsjs/)
+```
+<!-- Google Analytics -->
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+ga('create', 'UA-XXXXX-Y', 'auto');
+ga('send', 'pageview');
+</script>
+<!-- End Google Analytics -->
+```
+with global site tag:
+
+[Link](https://developers.google.com/analytics/devguides/collection/gtagjs)
+```
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){window.dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'GA_MEASUREMENT_ID');
+</script>
+```
+## Add site to GSC:
+1. verify with GA
+2. verify with adding this meta tag to main page's `head`: (copy from GSC)
+```
+<meta name="google-site-verification" content="***************" />
+```
