@@ -26,7 +26,8 @@ customize filters used in the minifier (paths, file names, ...). then:
 sh minifier.sh
 ```
 ## Preloading files
-you can preload a file (image, font, video, ...) on which page load depends.
+in order to ensure text remains visible during page load, you can preload a file (image, font, video, ...) on which page load depends. [Details](https://www.freecodecamp.org/news/web-fonts-in-2018-f191a48367e8/)
 ```
 <link rel="preload" as="font" href="/fonts/custom-font.woff" type="font/woff2" crossorigin="anonymous">
 ```
+other methods to improve font load time: [Link](https://gtmetrix.com/ensure-text-remains-visible-during-webfont-load.html)
