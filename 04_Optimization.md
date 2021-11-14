@@ -25,3 +25,8 @@ customize filters used in the minifier (paths, file names, ...). then:
 ```
 sh minifier.sh
 ```
+## Preloading files
+you can preload a file (image, font, video, ...) on which page load depends.
+```
+<link rel="preload" as="font" href="/fonts/custom-font.woff" type="font/woff2" crossorigin="anonymous">
+```
