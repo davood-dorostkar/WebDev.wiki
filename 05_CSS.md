@@ -1,5 +1,9 @@
 ## center an object
-to make sure object is centered:
+in some cases this works:
+```
+margin: 100px auto 94px;
+```
+but in some cases does not work. mostly for images. to make sure object is centered:
 
 simple:
 ```
