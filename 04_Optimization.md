@@ -31,3 +31,17 @@ in order to ensure text remains visible during page load, you can preload a file
 <link rel="preload" as="font" href="/fonts/custom-font.woff" type="font/woff2" crossorigin="anonymous">
 ```
 other methods to improve font load time: [Link](https://gtmetrix.com/ensure-text-remains-visible-during-webfont-load.html)
+
+## Prevent download image
+download only for desktop:
+```
+<picture>
+    <source srcset="picture.webp" media="(min-width: 481px)">
+    <img id="picture" src="" alt="">
+</picture>
+```
+```
+  #picture {
+      ...
+  }
+```
