@@ -39,3 +39,10 @@ try {
   alert(ex.number + "- " + ex.message);
 }
 ```
+## English <-> Persian character
+add [persianJs](https://github.com/davood-dorostkar/WebDev/blob/main/JS/persianDigits/persian.min.js) library to HTML. [Full Documentation](http://usablica.github.io/persian.js/)
+
+to convert english numbers to persian in JavaScript:
+```
+DateTime = persianJs(DateTime).englishNumber();
+```
