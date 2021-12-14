@@ -1,3 +1,4 @@
+![recaptcha](https://github.com/davood-dorostkar/WebDev/blob/main/images/recaptch_architecture.jpg)
 ## reCaptcha
 1. Make an account in [recaptcha](https://www.google.com/recaptcha/admin/create) website
 2. Add your keys to django `settings`:
