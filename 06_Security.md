@@ -6,7 +6,8 @@ GOOGLE_RECAPTCHA_SITE_KEY = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
 GOOGLE_RECAPTCHA_SECRET_KEY = "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
 ```
 3. Add this script to HTML:
-the `ajaxHandler()` does your website communications
+
+>the `ajaxHandler()` does your website communications in frontend
 ```
 <script src="https://www.google.com/recaptcha/api.js?render={{recaptcha_site_key}}"></script>
 <script defer>
@@ -25,7 +26,9 @@ the `ajaxHandler()` does your website communications
   <div class="submit" id="submit" onclick="checkCaptcha()">OK</div>
 </form>
 ```
-5. Change your `views`. For `Get` method, the backend gives `site key` to the frontend. for `Post` method, the frontend gives `token` to the backend.
+5. Change your `views`:
+
+>For `Get` method, the backend gives `site key` to the frontend. for `Post` method, the frontend gives `token` to the backend.
 ```
 @csrf_exempt
 def main_page(request):
