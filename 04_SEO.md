@@ -61,7 +61,7 @@ with global site tag:
   gtag('config', 'GA_MEASUREMENT_ID');
 </script>
 ```
-## Add site to GSC:
+## Add site to GSC
 1. verify with GA
 
 or
