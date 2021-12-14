@@ -59,3 +59,10 @@ def ManageOrder(request):
     else:
         return HttpResponse("Error in captcha code")
 ```
+7. Install and import `requests`:
+```
+pip install requests
+```
+```
+import requests
+```
