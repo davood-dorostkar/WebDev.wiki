@@ -1,4 +1,6 @@
 ## Install SSH
+> This is not required if you setup in vscode.
+
 For Linux:
 ```
 sudo apt update
