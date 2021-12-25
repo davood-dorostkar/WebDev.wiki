@@ -18,7 +18,7 @@ sudo systemctl status ssh
 ```
 
 ## Install in VScode
-install extension: Remote - SSH
+install extension: `Remote - SSH`
 
 ## Connect to a host
 default port is `22`
@@ -37,6 +37,7 @@ ssh username@ipAddress -p port
 ssh-keygen -t rsa -b 4096
 ```
 `id_rsa` is private, `id_rsa.pub` is public
+
 3. go to server in `~/.ssh`
 
 4. if the file `authorized_keys` exists go to 5, otherwise rename the file `id_rsa.pub` to `authorized_keys`
