@@ -17,3 +17,24 @@ adaptive:
   margin: 80px max(calc((100vw - 800px) / 2), 163px) 0;
   border-radius: 50px;
 ```
+## Animation
+define a keyfram:
+```
+    @keyframes appearBtn {
+      0% {
+        opacity: 0;
+        transform: scale(0);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+```
+add animation attribute:
+```
+    button {
+      animation: 300ms ease-in-out 0s 1 appearBtn;
+    }
+// duration - type - delay - repeat - keyframe function
+```
