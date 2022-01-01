@@ -18,6 +18,7 @@ adaptive:
   border-radius: 50px;
 ```
 ## Animation
+### Method 1
 define a keyfram:
 ```
     @keyframes appearBtn {
@@ -39,3 +40,22 @@ add animation attribute:
 
 // duration - type - delay - repeat - keyframe function
 ```
+### Method 2
+this method is simpler but more limited. define the transition:
+```
+button {
+   opacity: 1;
+   transition: opacity 0.5s ease-out;
+}
+```
+change it on a behavior
+```
+button:hover{
+   opacity: 0.8;
+}
+```
+or when JS changes the classes (or attributes directly):
+```
+button.active{
+   opacity: 0.8;
+}
