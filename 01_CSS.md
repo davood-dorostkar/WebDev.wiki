@@ -36,5 +36,6 @@ add animation attribute:
     button {
       animation: 300ms ease-in-out 0s 1 appearBtn;
     }
+
 // duration - type - delay - repeat - keyframe function
 ```
