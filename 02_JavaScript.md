@@ -46,3 +46,9 @@ to convert english numbers to persian in JavaScript:
 ```
 DateTime = persianJs(DateTime).englishNumber();
 ```
+## Mouse cursor shape
+to change the mouse shape:
+```
+document.body.style.cursor = 'crosshair';
+```
+a list of available options for cursor type: [List](https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_style_cursor2)
