@@ -52,3 +52,56 @@ to change the mouse shape:
 document.body.style.cursor = 'crosshair';
 ```
 a list of available options for cursor type: [List](https://www.w3schools.com/jsref/tryit.asp?filename=tryjsref_style_cursor2)
+## Strings
+### Remove characters
+remove 2 characters from the end
+```
+var str = "hello";
+str.slice(0, -2);
+```
+### String to numerical
+```
+parsInt(str)
+```
+```
+parseFloat(str)
+```
+## CSS Styles
+### Get element CSS style value
+from inline style:
+```
+element.style.opacity;
+```
+from current style no matter where it is defined:
+```
+window.getComputedStyle(element).opacity;
+```
+## Loops
+> `let`: does not manipulate global variables
+
+> `var`: manipulates global variables
+
+type 1:
+```
+for (let i = 0; i < 5; i++) {
+  //
+}
+```
+type 2:
+
+this can be `key` in `object` or `element` in `array`
+```
+for (let x in y) {
+  //
+}
+```
+type 3:
+```
+array.forEach(myFunction);
+```
+type 4:
+```
+for (let x of list) {
+  // 
+}
+```
