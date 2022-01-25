@@ -22,3 +22,11 @@ start a project:
 ```
 npm init
 ```
+Install a package globally:
+```
+npm install PACKAGE_NAME --g
+```
+List installed packages:
+```
+npm list --global
+```
