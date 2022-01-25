@@ -6,11 +6,11 @@ version:
 node -v
 ```
 ## npm commands
-npm is the default package manager [Documentation](https://docs.npmjs.com/cli/v6/commands)
+npm is the default package manager; [Documentation](https://docs.npmjs.com/cli/v6/commands), [Usefull guide](https://www.sitepoint.com/npm-guide/)
 
 install:
 
-[Documentation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
+[install guide](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 ```
 npm install -g npm
 ```
@@ -22,11 +22,45 @@ start a project:
 ```
 npm init
 ```
+Install a package locally:
+```
+npm install PACKAGE_NAME@1.9.1
+```
+this will create a `package.json` file in the project folder.
+
+samplae `package.json`:
+```
+{
+  "name": "project",
+  "version": "1.0.0",
+  "lockfileVersion": 1,
+  "requires": true,
+  "dependencies": {
+    "underscore": {
+      "version": "1.9.1",
+      "resolved": "https://registry.npmjs.org/underscore/-/underscore-1.9.1.tgz",
+      "integrity": "sha512-5/4etnCkd9c8gwgowi5/om/mYO5ajCaOgdzj/oW+0eQV9WxKBDZw5+ycmKmeaTXjInS/W0BzpGLo2xR2aBwZdg=="
+    }
+  }
+}
+```
+Remove a package locally:
+```
+npm uninstall PACKAGE_NAME 
+```
 Install a package globally:
 ```
 npm install PACKAGE_NAME --g
 ```
 List installed packages:
 ```
-npm list --global
+npm list --g
+```
+clean up old dependencies:
+```
+npm cache clean --force
+```
+remove `node_modules` folder:
+```
+find . -name "node_modules" -type d -exec rm -rf '{}' +
 ```
