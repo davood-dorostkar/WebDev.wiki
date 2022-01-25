@@ -26,6 +26,10 @@ Install a package locally:
 ```
 npm install PACKAGE_NAME@1.9.1
 ```
+or
+```
+npm i PACKAGE_NAME
+```
 this will create a `package.json` file in the project folder.
 
 samplae `package.json`:
@@ -48,6 +52,10 @@ Remove a package locally:
 ```
 npm uninstall PACKAGE_NAME 
 ```
+or
+```
+npm un PACKAGE_NAME
+```
 Install a package globally:
 ```
 npm install PACKAGE_NAME --g
@@ -56,6 +64,14 @@ List installed packages:
 ```
 npm list --g
 ```
+update packages:
+```
+npm update
+```
+or
+```
+npm up
+```
 clean up old dependencies:
 ```
 npm cache clean --force
@@ -63,4 +79,8 @@ npm cache clean --force
 remove `node_modules` folder:
 ```
 find . -name "node_modules" -type d -exec rm -rf '{}' +
+```
+run test (using whatever package you have installed, like jest):
+```
+npm t
 ```
