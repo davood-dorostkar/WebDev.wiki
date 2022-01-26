@@ -110,17 +110,17 @@ By making JS modules, you can connect multiple script files, and encapsulate dis
 ```
 <script type="module" src="/scripts/main.js"></script>
 ```
-let's say we have a `main.js` and `resource.js`; in the resource file, export whatever function or variable you need to use:
+let's say we have a `main.js` and `resource.js`; in the _resource_ file, export whatever function or variable you need to use:
 ```
 export function DoSomething() {
 //
 }
 ```
-then in the main file, import them like:
+then in the _main_ file, import them like:
 ```
 import { DoSomething } from "./resource.js";
 ```
-if you need to use variables of main inside resource, the best practice is to pass them as arguments:
+if you need to use variables of _main_ inside _resource_, the best practice is to pass them as arguments, rather than exporting them back to _resource_:
 ```
 // resource.js
 export function foo(var1, var2, var3)
