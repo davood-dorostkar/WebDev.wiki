@@ -105,3 +105,32 @@ for (let x of list) {
   // 
 }
 ```
+## Modules
+By making JS modules, you can connect multiple script files, and encapsulate distinct functionalities in different files. To define a module, insert the javascript file in HTML with `type="module"`. This is the main source code that will use other sources.
+```
+<script type="module" src="/scripts/main.js"></script>
+```
+let's say we have a `main.js` and `resource.js`; in the resource file, export whatever function or variable you need to use:
+```
+export function DoSomething() {
+//
+}
+```
+then in the main file, import them like:
+```
+import { DoSomething } from "./resource.js";
+```
+if you need to use variables of main inside resource, the best practice is to pass them as arguments:
+```
+// resource.js
+export function foo(var1, var2, var3)
+{
+//
+}
+```
+```
+// main.js
+import { foo } from "./resource.js";
+var var1, var2, var3;
+foo(var1, var2, var3);
+```
