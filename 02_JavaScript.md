@@ -134,3 +134,23 @@ import { foo } from "./resource.js";
 var var1, var2, var3;
 foo(var1, var2, var3);
 ```
+## Custom events
+make a new event:
+```
+const btnClicked = new Event("btnClicked");
+```
+trigger the event excactly wherever you want:
+```
+// CODE
+// CODE
+document.dispatchEvent(btnClicked);
+// CODE
+// CODE
+```
+catch it wherever you want:
+```
+document.addEventListener("btnClicked", () => {
+    // DO SOMETHING
+  });
+```
+> if you are using modules (having multiple encapsulated files), the event is defined globally and you do not need to import it manually.
