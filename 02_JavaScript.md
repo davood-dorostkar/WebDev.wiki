@@ -164,3 +164,18 @@ data.split()
 ```
 data.split(".", 1)
 ```
+## Passing Functions
+definition:
+```
+function square(x){
+return x*x;
+}
+
+function manipulation(value, func){
+func(value);
+}
+```
+Usage:
+```
+manipulation(3,square);
+```
