@@ -179,3 +179,19 @@ Usage:
 ```
 manipulation(3,square);
 ```
+## Unit Testing
+After installing and [configuring](https://github.com/amin-amani/DjangoTutorials/wiki/021_JS-unit-testing) jest, install `babel`:
+```
+npm install --save-dev jest @babel/plugin-transform-modules-commonjs
+```
+add a `.babelrc` to your project and add to it:
+```
+{
+  "env": {
+    "test": {
+      "plugins": ["@babel/plugin-transform-modules-commonjs"]
+    }
+  }
+}
+```
+[reference](https://how-to.dev/how-to-set-up-jest-for-es-module)
