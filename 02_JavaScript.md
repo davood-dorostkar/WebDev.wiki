@@ -154,3 +154,13 @@ document.addEventListener("btnClicked", () => {
   });
 ```
 > if you are using modules (having multiple encapsulated files), the event is defined globally and you do not need to import it manually.
+## Data manipulation
+```
+data.pop()
+```
+```
+data.split()
+```
+```
+data.split(".", 1)
+```
