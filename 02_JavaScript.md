@@ -181,3 +181,5 @@ manipulation(3,square);
 ```
 ## Unit Testing
 [configuring jest](https://github.com/amin-amani/DjangoTutorials/wiki/021_JS-unit-testing) 
+## Modern ES6 syntax
+[good guide](https://www.freecodecamp.org/news/learn-modern-javascript/)
