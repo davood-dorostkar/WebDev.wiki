@@ -183,3 +183,32 @@ manipulation(3,square);
 [configuring jest](https://github.com/amin-amani/DjangoTutorials/wiki/021_JS-unit-testing) 
 ## Modern ES6 syntax
 [good guide](https://www.freecodecamp.org/news/learn-modern-javascript/)
+## Canvas
+initialize a canvas:
+```
+const canvas = document.getElementById("canvas");
+const ctx = canvas.getContext("2d");
+const image = new Image();
+```
+draw an image inside a canvas:
+```
+ctx.drawImage(image, 0, 0);
+
+or
+
+ctx.drawImage(image, 0, 0, canvas.clientWidth, canvas.clientHeight);
+// image obj -- origin x position (relative to screen) -- origin y position -- image width -- image height
+```
+### Image original size
+```
+const OriginalWidth = image.naturalWidth;
+const OriginalHeight = image.naturalHeight;
+```
+### Preserve actual image aspect ratio
+```
+const OriginalWidth = image.naturalWidth;
+const OriginalHeight = image.naturalHeight;
+
+canvas.width = canvas.clientWidth;
+canvas.height = canvas.width * (OriginalHeight / OriginalWidth);
+```
