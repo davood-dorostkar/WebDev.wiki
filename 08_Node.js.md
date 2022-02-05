@@ -64,6 +64,19 @@ List installed packages:
 ```
 npm list --g
 ```
+or
+```
+npm -gp ls --depth=0
+```
+Uninstall all global packages:
+```
+npm list -g --depth=0. | awk -F ' ' '{print $2}' | awk -F '@' '{print $1}'  | xargs npm remove -g
+```
+Using Powershell:
+```
+npm -gp ls --depth=0 | ForEach-Object { Get-Item $_ } | Where { $_.Name -ne 'npm' } | ForEach-Object { npm rm -g $_.Name }
+
+```
 update packages:
 ```
 npm update
