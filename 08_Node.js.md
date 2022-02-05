@@ -65,6 +65,10 @@ Install a package globally:
 ```
 npm install PACKAGE_NAME --g
 ```
+Install packages from text file:
+```
+cat jsrequirements.txt | xargs npm install -g --save-dev --force
+```
 List installed packages:
 ```
 npm list --g
