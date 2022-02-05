@@ -56,6 +56,11 @@ or
 ```
 npm un PACKAGE_NAME
 ```
+To also remove references and devDependencies in `package.json`:
+```
+npm uninstall -S <package-name>
+npm uninstall -D <package-name>
+```
 Install a package globally:
 ```
 npm install PACKAGE_NAME --g
