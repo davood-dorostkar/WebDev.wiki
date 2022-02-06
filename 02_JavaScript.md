@@ -212,3 +212,9 @@ const OriginalHeight = image.naturalHeight;
 canvas.width = canvas.clientWidth;
 canvas.height = canvas.width * (OriginalHeight / OriginalWidth);
 ```
+## Form Data
+print data inside a form:
+```
+for(var pair of formData.entries()) {
+   console.log(pair[0]+ ', '+ pair[1]);
+}
