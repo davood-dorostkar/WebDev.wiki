@@ -105,6 +105,18 @@ for (let x of list) {
   // 
 }
 ```
+### To access index:
+```
+myArray.forEach(function (value, i) {
+    console.log('%d: %s', i, value);
+});
+```
+or
+```
+for (const [i, value] of myArray.entries()) {
+    console.log('%d: %s', i, value);
+}
+```
 ## Modules
 By making JS modules, you can connect multiple script files, and encapsulate distinct functionalities in different files. To define a module, insert the javascript file in HTML with `type="module"`. This is the main source code that will use other sources.
 ```
