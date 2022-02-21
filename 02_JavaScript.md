@@ -66,6 +66,16 @@ parsInt(str)
 ```
 parseFloat(str)
 ```
+### Parse Json
+```
+let x = {'name':'john','age':'29','alive':true};
+let data = JSON.parse(x);
+if (data.alive)
+{
+console.log(data.name);
+console.log(data.age);
+}
+```
 ## CSS Styles
 ### Get element CSS style value
 from inline style:
@@ -223,6 +233,38 @@ const OriginalHeight = image.naturalHeight;
 
 canvas.width = canvas.clientWidth;
 canvas.height = canvas.width * (OriginalHeight / OriginalWidth);
+```
+### Type inside canvas
+```
+ctx.beginPath();
+ctx.textAlign = "left";
+ctx.textBaseline = "top";
+ctx.font = "lighter 15px courier";
+ctx.fillStyle = "white";
+ctx.fillText(text,StartPositionX,StartPositionY);
+```
+### make a filled rectangle
+```
+ctx.beginPath();
+ctx.fillStyle = "white";
+ctx.fillRect(
+    StartPoint.x,
+    StartPoint.y,
+    Width,
+    Height
+  );
+```
+### make a stroke rectangle
+```
+ctx.beginPath();
+ctx.lineWidth = "1";
+ctx.strokeStyle = "rgba(0,255,0,1)";
+ctx.rect(
+    StartPoint.x,
+    StartPoint.y,
+    Width,
+    Height
+);
 ```
 ## Form Data
 print data inside a form:
