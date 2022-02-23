@@ -272,3 +272,23 @@ print data inside a form:
 for(var pair of formData.entries()) {
    console.log(pair[0]+ ': '+ pair[1]);
 }
+## Colors
+Hex to RGBA:
+```
+function HexColorToRGBA(color, alpha) {
+  var r = parseInt(color.slice(1, 3), 16),
+    g = parseInt(color.slice(3, 5), 16),
+    b = parseInt(color.slice(5, 7), 16);
+  return `rgba(${r},${g},${b},${alpha})`;
+}
+‍‍‍```
+RGB to RGBA:
+```
+function RGBColorToRGBA(color, alpha) {
+  color = color.slice(4).slice(0, -1);
+  let r = parseInt(color.split(",")[0]);
+  let g = parseInt(color.split(",")[1]);
+  let b = parseInt(color.split(",")[2]);
+  return `rgba(${r},${g},${b},${alpha})`;
+}
+```
