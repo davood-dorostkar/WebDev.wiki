@@ -282,6 +282,7 @@ function HexColorToRGBA(color, alpha) {
     b = parseInt(color.slice(5, 7), 16);
   return `rgba(${r},${g},${b},${alpha})`;
 }
+
 ‍‍‍```
 RGB to RGBA:
 ```
