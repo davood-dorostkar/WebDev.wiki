@@ -285,12 +285,4 @@ function HexColorToRGBA(color, alpha) {
 
 ‍‍‍```
 RGB to RGBA:
-```
-function RGBColorToRGBA(color, alpha) {
-  color = color.slice(4).slice(0, -1);
-  let r = parseInt(color.split(",")[0]);
-  let g = parseInt(color.split(",")[1]);
-  let b = parseInt(color.split(",")[2]);
-  return `rgba(${r},${g},${b},${alpha})`;
-}
-```
+
