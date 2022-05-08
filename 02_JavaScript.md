@@ -294,3 +294,15 @@ function RGBColorToRGBA(color, alpha) {
   return `rgba(${r},${g},${b},${alpha})`;
 }
 ```
+## Javascript Debugging
+very well explained in [This video](https://www.youtube.com/watch?v=eGpCdJ8DDaM)
+
+Options(I liked option 3):
+
+1. Using `console.log()`
+
+2. Using `debugger;`
+
+3. Using `Sources` section in browser
+
+4. Using `Debugger for Chrome` in VScode
