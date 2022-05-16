@@ -76,6 +76,10 @@ console.log(data.name);
 console.log(data.age);
 }
 ```
+### Remove `spaces` from string:
+```
+str = str.replace(/\s+/g, '');
+```
 ## CSS Styles
 ### Get element CSS style value
 from inline style:
