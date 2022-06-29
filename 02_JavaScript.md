@@ -160,6 +160,22 @@ import { foo } from "./resource.js";
 var var1, var2, var3;
 foo(var1, var2, var3);
 ```
+## Event Handling
+simple events:
+```
+btn.addEventListener("click", OnBtnClicked);
+function OnBtnClicked(){
+console.log('triggered');
+}
+```
+if you want to access global objects assign the function to a variable (the difference needs more survey, but this way works better):
+```
+btn.addEventListener("click", OnBtnClicked);
+var OnBtnClicked = () => {
+  StateMachine.CurrentPage++;
+  console.log(StateMachine.CurrentPage);
+};
+```
 ## Custom events
 make a new event:
 ```
