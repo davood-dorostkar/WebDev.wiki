@@ -326,3 +326,33 @@ Options(I liked option 3):
 3. Using `Sources` section in browser
 
 4. Using `Debugger for Chrome` in VScode
+
+## Switch-case
+```
+ switch (type) {
+        case "number":
+            context += 1;
+          break;
+        case "radio":
+            context += 2;
+          break;
+        case "checkbox":
+            context += 3;
+          break;
+      }
+```
+same statement for multiple cases:
+```
+ switch (type) {
+        case "number":
+        case "text":
+            context += 1;
+          break;
+        case "radio":
+            context += 2;
+          break;
+        case "checkbox":
+            context += 3;
+          break;
+      }
+```
