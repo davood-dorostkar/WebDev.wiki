@@ -26,3 +26,8 @@ match any set of 1 or more characters:
 ```
 /[^]+/
 ```
+[reference](https://www3.ntu.edu.sg/home/ehchua/programming/howto/Regexe.html)
+
+[tool](https://regexr.com)
+
+[tool](https://regex101.com)
