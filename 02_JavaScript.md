@@ -356,3 +356,10 @@ same statement for multiple cases:
           break;
       }
 ```
+## Dictionaries
+find key by its value:
+```
+function getKeyByValue(obj, value) {
+  return Object.keys(obj).find(key => obj[key] === value);
+}
+```
