@@ -21,6 +21,7 @@ match phone number:
 match any character but 'z':
 ```
 /[^z]/
+```
 match any set of 1 or more characters:
 ```
 /[^]+/
