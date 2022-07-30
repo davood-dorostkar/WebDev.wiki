@@ -62,11 +62,16 @@ with global site tag:
 </script>
 ```
 ## Add site to GSC
-1. verify with GA
+### 1. verify with GA
 
-or
-
-2. verify with adding this meta tag to main page's `head`: (copy from GSC)
+### 2. verify with adding this meta tag to main page's `head`: (copy from GSC)
 ```
 <meta name="google-site-verification" content="***************" />
 ```
+### 3. **BEST PRACTICE** (adding whole domain via server settings)
+
+![](https://github.com/davood-dorostkar/WebDev/blob/main/images/gsc-dns1.webp)
+![](https://github.com/davood-dorostkar/WebDev/blob/main/images/gsc-dns2.webp)
+![](https://github.com/davood-dorostkar/WebDev/blob/main/images/gsc-dns3.webp)
+![](https://github.com/davood-dorostkar/WebDev/blob/main/images/gsc-dns4.webp)
+![](https://github.com/davood-dorostkar/WebDev/blob/main/images/gsc-dns5.webp)
