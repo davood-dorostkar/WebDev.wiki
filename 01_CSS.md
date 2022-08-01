@@ -59,3 +59,8 @@ or when JS changes the classes (or attributes directly):
 button.active{
    opacity: 0.8;
 }
+```
+## Style a file upload input
+you should hide the input, wrap it inside a `label`, and then style the label
+
+[reference](https://stackoverflow.com/questions/572768/styling-an-input-type-file-button)
