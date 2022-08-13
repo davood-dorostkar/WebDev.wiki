@@ -378,3 +378,4 @@ let funcUser = func.bind(user);
 funcUser(); // John
 ```
 [good explanation](https://javascript.info/bind)
+[bind function with arguments](http://adripofjavascript.com/blog/drips/partial-application-with-function-bind.html)
