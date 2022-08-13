@@ -363,3 +363,18 @@ function getKeyByValue(obj, value) {
   return Object.keys(obj).find(key => obj[key] === value);
 }
 ```
+## Function binding
+you can give custom `this` to functions like:
+```
+let user = {
+  firstName: "John"
+};
+
+function func() {
+  alert(this.firstName);
+}
+
+let funcUser = func.bind(user);
+funcUser(); // John
+```
+[good explanation](https://javascript.info/bind)
