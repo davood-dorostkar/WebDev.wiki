@@ -377,5 +377,8 @@ function func() {
 let funcUser = func.bind(user);
 funcUser(); // John
 ```
+> Note: the `event`s do not need to be input to the function, they are automatically imported and you can access the event inside the function with keyword `event`.
+
 [good explanation](https://javascript.info/bind)
+
 [bind function with arguments](http://adripofjavascript.com/blog/drips/partial-application-with-function-bind.html)
