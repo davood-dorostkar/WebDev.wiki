@@ -382,3 +382,9 @@ funcUser(); // John
 [good explanation](https://javascript.info/bind)
 
 [bind function with arguments](http://adripofjavascript.com/blog/drips/partial-application-with-function-bind.html)
+## Global Variables
+there are a lot of variables defined globally and can be accessed everywhere, like `event`. you can see a list of them by:
+```
+Object.keys( window );
+```
+For example, One can access the current event through `window.event`. Just using `event` is implicitly accessing `window.event`.
