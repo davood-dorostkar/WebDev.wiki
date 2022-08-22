@@ -229,6 +229,10 @@ You can also configure it interactively with (you must have a `package.json` in 
 ```
 jest --init
 ```
+To create a `package.json` run:
+```
+npm init
+```
 ### Mock window
 when testing, you do not have access to the `window` object, as it is not defined. To mock a window you can:
 ```
