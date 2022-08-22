@@ -223,6 +223,29 @@ manipulation(3,square);
 ```
 ## Unit Testing
 [configuring jest](https://github.com/amin-amani/DjangoTutorials/wiki/021_JS-unit-testing) 
+
+when testing, you do not have access to the `window` object, as it is not defined. To mock a window you can:
+```
+let windowSpy;
+beforeEach(() => {
+  windowSpy = jest.spyOn(window, "window", "get");
+});
+afterEach(() => {
+  windowSpy.mockRestore();
+});
+```
+then set any variable you need like:
+```
+  windowSpy.mockImplementation(() => ({
+    event: {
+      key: PressedKey,
+    },
+  }));
+```
+then test it like:
+```
+expect(window.event.key).toEqual("r");
+```
 ## Modern ES6 syntax
 [good guide](https://www.freecodecamp.org/news/learn-modern-javascript/)
 ## Canvas
