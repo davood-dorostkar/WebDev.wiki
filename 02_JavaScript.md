@@ -222,8 +222,9 @@ Usage:
 manipulation(3,square);
 ```
 ## Unit Testing
+### Install
 [configuring jest](https://github.com/amin-amani/DjangoTutorials/wiki/021_JS-unit-testing) 
-
+### Mock window
 when testing, you do not have access to the `window` object, as it is not defined. To mock a window you can:
 ```
 let windowSpy;
@@ -246,6 +247,24 @@ then test it like:
 ```
 expect(window.event.key).toEqual("r");
 ```
+### Specific test
+test only certain (one or more) unit test:
+```
+test.only("only this test is run",()=>{
+///
+}
+```
+skip certain unit test:
+```
+test.skip("only this test is run",()=>{
+///
+}
+```
+run certain tests with interactive mode:
+```
+jest --watch
+```
+[guide](https://codewithhugo.com/run-skip-single-jest-test/)
 ## Modern ES6 syntax
 [good guide](https://www.freecodecamp.org/news/learn-modern-javascript/)
 ## Canvas
