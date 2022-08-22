@@ -265,6 +265,11 @@ run certain tests with interactive mode:
 jest --watch
 ```
 [guide](https://codewithhugo.com/run-skip-single-jest-test/)
+### Test canvas
+if you have `canvas` in your code, you should install it first:
+```
+npm i --save-dev canvas
+```
 ## Modern ES6 syntax
 [good guide](https://www.freecodecamp.org/news/learn-modern-javascript/)
 ## Canvas
