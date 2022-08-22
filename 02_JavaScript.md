@@ -224,6 +224,11 @@ manipulation(3,square);
 ## Unit Testing
 ### Install
 [configuring jest](https://github.com/amin-amani/DjangoTutorials/wiki/021_JS-unit-testing) 
+
+You can also configure it interactively with (you must have a `package.json` in the root. it can be empty):
+```
+jest --init
+```
 ### Mock window
 when testing, you do not have access to the `window` object, as it is not defined. To mock a window you can:
 ```
