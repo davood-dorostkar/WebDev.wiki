@@ -413,11 +413,20 @@ same statement for multiple cases:
       }
 ```
 ## Dictionaries
-find key by its value:
+### find key by its value:
 ```
 function getKeyByValue(obj, value) {
   return Object.keys(obj).find(key => obj[key] === value);
 }
+```
+### check if dictionary obj has specific property(key):
+```
+const object1 = {
+  prop: 'exists'
+};
+
+console.log(Object.hasOwn(object1, 'prop'));
+// expected output: true
 ```
 ## Function binding
 you can give custom `this` to functions like:
