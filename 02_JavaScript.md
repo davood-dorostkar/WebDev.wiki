@@ -453,3 +453,7 @@ there are a lot of variables defined globally and can be accessed everywhere, li
 Object.keys( window );
 ```
 For example, One can access the current event through `window.event`. Just using `event` is implicitly accessing `window.event`.
+## Get Children
+```
+let cells = row.children;
+```
