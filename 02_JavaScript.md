@@ -206,6 +206,14 @@ data.split()
 ```
 data.split(".", 1)
 ```
+### Select custom element arrays by index:
+> start: Optional. Start position. Default is 0. Negative numbers select from the end of the array.
+
+> end: Optional. End position. Default is last element. Negative numbers select from the end of the array.
+```
+array.slice(start, end)
+```
+
 ## Passing Functions
 definition:
 ```
