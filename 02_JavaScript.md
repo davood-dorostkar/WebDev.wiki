@@ -213,7 +213,11 @@ data.split(".", 1)
 ```
 array.slice(start, end)
 ```
-
+### Convert Nodelist to Array
+```
+let rows = document.querySelectorAll("tr");
+rowsArray = Array.from(rows);
+```
 ## Passing Functions
 definition:
 ```
