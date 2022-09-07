@@ -218,6 +218,10 @@ array.slice(start, end)
 let rows = document.querySelectorAll("tr");
 rowsArray = Array.from(rows);
 ```
+### Find index of element form nodelist
+```
+let index = Array.from(nodelist.children).indexOf(element);
+```
 ## Passing Functions
 definition:
 ```
