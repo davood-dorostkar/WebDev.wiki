@@ -31,7 +31,41 @@ or more custom:
      )
 ```
 ## Add site to G Analytics
-with analytics.js:
+[Best explanation](https://www.youtube.com/watch?v=6upqv3kaIIk)
+### with Google tag manager:
+add this to page head:
+```
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-552BFWP');</script>
+<!-- End Google Tag Manager -->
+```
+add this to page body (optional):
+```
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-552BFWP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+```
+### with Google tag (if you do not want to use GTM):
+
+[Link](https://developers.google.com/analytics/devguides/collection/gtagjs)
+```
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){window.dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'GA_MEASUREMENT_ID');
+</script>
+```
+
+### with analytics.js (Legacy):
 
 [Link](https://developers.google.com/analytics/devguides/collection/analyticsjs/)
 ```
@@ -47,20 +81,7 @@ ga('send', 'pageview');
 </script>
 <!-- End Google Analytics -->
 ```
-with global site tag:
 
-[Link](https://developers.google.com/analytics/devguides/collection/gtagjs)
-```
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){window.dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'GA_MEASUREMENT_ID');
-</script>
-```
 ## Add site to GSC
 ### 1. verify with GA
 
