@@ -50,6 +50,8 @@ add this to page body (optional):
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 ```
+then configure it in the GTM dashboard.
+
 ### with Google tag (if you do not want to use GTM):
 
 [Link](https://developers.google.com/analytics/devguides/collection/gtagjs)
