@@ -473,3 +473,133 @@ For example, One can access the current event through `window.event`. Just using
 ```
 let cells = row.children;
 ```
+## Data Types
+comparison of **`var`**, **`let`**, and **`const`**:
+
+### 1. **Scope**:
+   - **`var`**: Function-scoped. It is available throughout the entire function, and if declared in a block (like an `if` statement), it is still accessible outside that block.
+   - **`let`**: Block-scoped. It is only available within the block (e.g., inside `{}`) where it was declared, including loops and conditional blocks.
+   - **`const`**: Block-scoped, like `let`. It is only accessible within the block where it is declared.
+
+#### Example:
+
+```javascript
+if (true) {
+    var a = 10;
+    let b = 20;
+    const c = 30;
+}
+console.log(a); // 10 (function-scoped, accessible outside the block)
+console.log(b); // ReferenceError: b is not defined (block-scoped)
+console.log(c); // ReferenceError: c is not defined (block-scoped)
+```
+
+### 2. **Hoisting**:
+   - **`var`**: Variables declared with `var` are hoisted to the top of their scope (function or global), but they are initialized with `undefined`. This can lead to unexpected behavior.
+   - **`let`**: Variables declared with `let` are hoisted, but they are in a **temporal dead zone** until their declaration is encountered. Accessing them before the declaration results in a `ReferenceError`.
+   - **`const`**: Like `let`, `const` variables are hoisted but also remain in the **temporal dead zone** until their declaration is encountered.
+
+#### Example:
+
+```javascript
+console.log(a); // undefined (due to hoisting with `var`)
+var a = 10;
+
+console.log(b); // ReferenceError: Cannot access 'b' before initialization
+let b = 20;
+
+console.log(c); // ReferenceError: Cannot access 'c' before initialization
+const c = 30;
+```
+
+### 3. **Re-declaration**:
+   - **`var`**: Can be **re-declared** within the same scope, which can lead to unintentional overwriting of variables.
+   - **`let`**: Cannot be **re-declared** in the same scope. This helps prevent accidental redefinitions of variables.
+   - **`const`**: Like `let`, it **cannot be re-declared** in the same scope.
+
+#### Example:
+
+```javascript
+var x = 5;
+var x = 10; // Allowed with `var`
+console.log(x); // 10
+
+let y = 5;
+let y = 10; // SyntaxError: Identifier 'y' has already been declared
+
+const z = 5;
+const z = 10; // SyntaxError: Identifier 'z' has already been declared
+```
+
+### 4. **Re-assignment**:
+   - **`var`**: Re-assignment is allowed. You can change the value of a `var` variable after it’s declared.
+   - **`let`**: Re-assignment is allowed. You can change the value of a `let` variable.
+   - **`const`**: Re-assignment is **not allowed**. Once a `const` variable is assigned a value, you cannot change it.
+
+#### Example:
+
+```javascript
+var x = 10;
+x = 20; // Allowed with `var`
+
+let y = 10;
+y = 20; // Allowed with `let`
+
+const z = 10;
+z = 20; // TypeError: Assignment to constant variable.
+```
+
+### 5. **Initialization**:
+   - **`var`**: Can be declared without initialization. If not initialized, it is automatically assigned `undefined`.
+   - **`let`**: Can also be declared without initialization, and later assigned a value.
+   - **`const`**: Must be **initialized at the time of declaration**. You cannot declare a `const` without assigning a value.
+
+#### Example:
+
+```javascript
+var a; // Allowed
+a = 10;
+console.log(a); // 10
+
+let b; // Allowed
+b = 20;
+console.log(b); // 20
+
+const c; // SyntaxError: Missing initializer in const declaration
+c = 30;
+```
+
+### 6. **Mutability of Objects and Arrays**:
+   - **`var`** and **`let`**: Allow re-assignment and mutation of objects or arrays stored in them.
+   - **`const`**: While `const` doesn’t allow re-assignment, it **does allow mutation** of objects and arrays. The reference (binding) to the object/array cannot be changed, but the content can be modified.
+
+#### Example:
+
+```javascript
+const arr = [1, 2, 3];
+arr.push(4); // This is allowed
+console.log(arr); // [1, 2, 3, 4]
+
+arr = [5, 6, 7]; // TypeError: Assignment to constant variable
+
+const obj = { name: "Alice" };
+obj.name = "Bob"; // Allowed (object mutation is allowed)
+console.log(obj.name); // "Bob"
+```
+
+### Summary Table:
+
+| Feature                        | **`var`**                           | **`let`**                           | **`const`**                             |
+|---------------------------------|-------------------------------------|-------------------------------------|-----------------------------------------|
+| **Scope**                       | Function-scoped                    | Block-scoped                        | Block-scoped                            |
+| **Hoisting**                    | Hoisted (initialized with `undefined`) | Hoisted (in temporal dead zone)     | Hoisted (in temporal dead zone)         |
+| **Re-declaration**              | Allowed                            | Not allowed                        | Not allowed                            |
+| **Re-assignment**               | Allowed                            | Allowed                            | Not allowed                            |
+| **Initialization**              | Optional (defaults to `undefined`)  | Optional                           | Required (must be initialized)          |
+| **Mutability (for objects/arrays)** | Allows re-assignment and mutation   | Allows re-assignment and mutation   | Allows mutation, but not re-assignment  |
+| **Global Object Behavior**      | Becomes a property of `window`      | Does not become a property of `window` | Does not become a property of `window` |
+
+### Conclusion:
+- Use **`var`** only for legacy code since it has unpredictable scoping issues.
+- Use **`let`** when you need to declare variables that you might re-assign later or require block scoping.
+- Use **`const`** when you want to ensure that a variable will never be re-assigned. It's especially useful for constants, configurations, and object references that shouldn’t change.
